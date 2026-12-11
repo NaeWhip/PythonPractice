@@ -4,7 +4,7 @@ from salary_employee import SalaryEmployee
 from commission_employee import CommissionEmployee
 
 def main():
-
+    # Displays directory of each base type in each department
     employee_dct = {
         "Sales": [
             HourlyEmployee("Nick Delfaco", 1001, "Sales", "Sales Associate", 25, 40),
@@ -53,7 +53,7 @@ def main():
             # Displays the information of the employees
             print (f'\t{employee.get_name()} ({employee_type}): ${pay:.2f}')
 
-            # Displays base pay and commission breakdown
+            # Outputs base pay and commission breakdown
             if isinstance(employee, CommissionEmployee):
                 base_pay = employee.get_base()
                 commission = employee.get_commission()
